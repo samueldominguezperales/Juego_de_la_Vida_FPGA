@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compara el volcado de tb_life_core contra un modelo de referencia del Juego de la Vida.
+"""Compara el volcado de tb_life_core contra un modelo de referencia del Juego de la Vida (regla HighLife B36/S23).
 
 Uso: python3 check_life.py life_dump.txt GENS
 
@@ -20,7 +20,8 @@ def step(grid):
             n = sum(grid[(r + dr) % rows][(c + dc) % cols] == '#'
                     for dr in (-1, 0, 1) for dc in (-1, 0, 1) if dr or dc)
             alive = grid[r][c] == '#'
-            line += '#' if n == 3 or (n == 2 and alive) else '.'
+            # HighLife B36/S23: nace con 3 o 6 vecinas, sobrevive con 2 o 3
+            line += '#' if n == 3 or (n == 6 and not alive) or (n == 2 and alive) else '.'
         nxt.append(line)
     return nxt
 
