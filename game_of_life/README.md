@@ -1,9 +1,9 @@
 # Proyecto final: Juego de la Vida en FPGA (ALINX AX7Z020B)
 
 **Integrantes:**
-- _Nombre 1_
-- _Nombre 2_
-- _Nombre 3_
+- Justin Eliot Joao Flores Espinoza
+- Osvaldo Hernandez Mendez
+- Samuel Dominguez Perales
 
 **Video (≤ 1 min):** https://youtu.be/lshMmMQnEzA
 
