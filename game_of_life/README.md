@@ -7,15 +7,6 @@
 
 **Video (≤ 1 min):** https://youtu.be/lshMmMQnEzA
 
-El proyecto base muestra el Juego de la Vida por HDMI a 640×480 y 60 Hz. Le hicimos cuatro cambios, cada uno con su propio commit:
-
-| # | Cambio | Archivo | Commit |
-|---|--------|---------|--------|
-| 1 | Glider nuevo en el patrón inicial | `life_core.vhd` | `Cambio 1: agregar constante GLIDER…` |
-| 2 | Tablero de 160×120 celdas de 4×4 px | `game_of_life_top.vhd` | `Cambio 2: tablero de 160x120…` |
-| 3 | Paleta de colores propia | `game_of_life_top.vhd` | `Cambio 3: nueva paleta…` |
-| 4 | Regla HighLife B36/S23 | `life_core.vhd` (y el modelo `scripts/check_life.py`) | `Cambio 4: regla HighLife…` |
-
 ---
 
 ## Cambio 1: glider nuevo
