@@ -142,6 +142,4 @@ if n = 3 or (n = 6 and cur(c) = '0') or (n = 2 and cur(c) = '1') then
 
 ## Cierre
 
-La neta, lo que más nos costó fue el tablero de 160×120. Al principio creíamos que nomás era cambiar `COLS` y `ROWS`, pero no: si se te olvida ajustar la fila, la columna o la rejilla, la imagen sale estirada o repetida. Lo sacamos haciendo la cuenta de cuántos píxeles mide cada celda (640/160 = 480/120 = 4) y de ahí salieron todos los demás cambios. Antes de quemarlo en la tarjeta lo probamos en simulación para no andar adivinando.
-
-También nos topamos con cosas que no esperábamos. Vivado no quería compilar cuando el proyecto estaba en una carpeta con una ruta muy larga y con espacios, y se arregló moviéndolo a una ruta corta. Además, con la regla HighLife el glider gun se desarma solito a los pocos segundos, así que para el video tuvimos que grabar justo después de presionar KEY1. Nuestro glider nuevo sí jala todo el tiempo. En general estuvo chido, porque entendimos cómo se guarda el tablero, cómo se calcula cada generación y cómo llega la imagen al monitor por HDMI.
+La neta, lo que más nos costó fue el tablero de 160×120. Al principio creíamos que nomás era cambiar `COLS` y `ROWS`, pero no: si se te olvida ajustar la fila, la columna o la rejilla, la imagen sale estirada o repetida. Lo sacamos haciendo la cuenta de cuántos píxeles mide cada celda (640/160 = 480/120 = 4) y de ahí salieron todos los demás cambios.
